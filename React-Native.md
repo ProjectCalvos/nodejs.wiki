@@ -1,12 +1,12 @@
-# Primeros pasos en React Native
-## Instalación y set up
+# React Native
+## Installation & set up
 
-### Instalación de Node.js
+### Install Node.js
 https://nodejs.org/en/download/
 
-### Instalación de React-Native
+### Install de React-Native
 https://facebook.github.io/react-native/docs/getting-started.html
 
-### Emulador gratuito Genymotion
-Podéis encontrarlo [aquí](https://www.genymotion.com/). Hay que registrarse [de forma gratuita](https://www.genymotion.com/fun-zone/) 
+### Genymotion: Free Android Emulator.
+You can find it [here](https://www.genymotion.com/). You have to sign in [with a free account](https://www.genymotion.com/fun-zone/) 
 > For fun.
