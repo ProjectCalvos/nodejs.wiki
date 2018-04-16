@@ -4,4 +4,5 @@
 https://facebook.github.io/react-native/docs/getting-started.html
 
 ### Emulador gratuito Genymotion
-Podéis encontrarlo [aquí](https://www.genymotion.com/). Hay que registrarse de forma gratuita > For fun.
+Podéis encontrarlo [aquí](https://www.genymotion.com/). Hay que registrarse de forma gratuita 
+> For fun.
