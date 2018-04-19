@@ -1,3 +1,3 @@
 Welcome to the nodejs wiki!
 
-[Guía APP React Native](https://github.com/ProjectCalvos/nodejs/wiki/React-Native)
+[Guía APP React Native](https://mothsnok.github.io/React-Native-Install/)
